@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "The Haunted Forest",
+        "lines": [
+            "You stand at the edge of a dark, misty forest.",
+            "A strange noise echoes from the trees.",
+            "You see a glowing light in the distance.",
+            "As you approach, the light fades away.",
+            "You find an old, rusty key on the ground.",
+            "You use the key to open a hidden door.",
+            "Inside, you find a treasure chest!",
+            "Congratulations! You found the gold!"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "The Space Station",
+        "lines": [
+            "You wake up in a cold, metallic room.",
+            "The alarms are blaring loudly.",
+            "You rush to the control panel.",
+            "The oxygen levels are dropping fast!",
+            "You manage to stabilize the system just in time.",
+            "A message appears on the screen: 'Hello, world.'",
+            "You realize you are not alone..."
+        ]
+    }
+]
